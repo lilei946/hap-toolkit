@@ -4,14 +4,14 @@
  */
 
 import { stringifyRequest } from 'loader-utils'
-import { parseFragmentsWithCache } from '@hap-toolkit/compiler'
+import { parseFragmentsWithCache } from '@hap-toolkit-vivo/compiler'
 import {
   processStyleFrag,
   processScriptFrag,
   processImportFrag,
   parseImportList
 } from './ux-fragment-utils'
-import { globalConfig } from '@hap-toolkit/shared-utils'
+import { globalConfig } from '@hap-toolkit-vivo/shared-utils'
 
 export default async function appLoader(source) {
   const codes = []

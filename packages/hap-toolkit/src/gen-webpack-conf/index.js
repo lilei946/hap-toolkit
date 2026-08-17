@@ -19,9 +19,9 @@ import {
   mergeCompileOptionsObject,
   globalConfig,
   eventBus
-} from '@hap-toolkit/shared-utils'
-import { name, postHook as packagerPostHook } from '@hap-toolkit/packager'
-import { postHook as xvmPostHook } from '@hap-toolkit/dsl-xvm'
+} from '@hap-toolkit-vivo/shared-utils'
+import { name, postHook as packagerPostHook } from '@hap-toolkit-vivo/packager'
+import { postHook as xvmPostHook } from '@hap-toolkit-vivo/dsl-xvm'
 import ManifestWatchPlugin from '../plugins/manifest-watch-plugin'
 import { resolveEntries } from '../utils'
 import getDevtool from './get-devtool'

@@ -4,9 +4,9 @@
  */
 
 import path from 'path'
-import { colorconsole, compileOptionsObject } from '@hap-toolkit/shared-utils'
-import { ENTRY_TYPE } from '@hap-toolkit/compiler'
-import { resolveFile } from '@hap-toolkit/packager'
+import { colorconsole, compileOptionsObject } from '@hap-toolkit-vivo/shared-utils'
+import { ENTRY_TYPE } from '@hap-toolkit-vivo/compiler'
+import { resolveFile } from '@hap-toolkit-vivo/packager'
 
 const NOT_ALLOW_CHARS = [
   '@',

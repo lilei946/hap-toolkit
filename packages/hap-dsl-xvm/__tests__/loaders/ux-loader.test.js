@@ -6,7 +6,7 @@
 const path = require('path')
 const { rowify } = require('hap-dev-utils')
 const uxLoader = require('../../lib/loaders/ux-loader').default
-const { globalConfig } = require('@hap-toolkit/shared-utils')
+const { globalConfig } = require('@hap-toolkit-vivo/shared-utils')
 
 globalConfig.SRC_DIR = __dirname
 

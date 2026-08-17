@@ -5,7 +5,7 @@
 
 import fs from 'fs'
 
-import { colorconsole } from '@hap-toolkit/shared-utils'
+import { colorconsole } from '@hap-toolkit-vivo/shared-utils'
 
 const pkgReg = /^quickapp-dsls.*$/
 

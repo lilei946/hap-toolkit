@@ -6,7 +6,7 @@
 import fs from 'fs-extra'
 import path from 'path'
 import { getLastLoaderPath } from '../common/utils'
-import { calcDataDigest } from '@hap-toolkit/shared-utils'
+import { calcDataDigest } from '@hap-toolkit-vivo/shared-utils'
 
 import {
   LOADER_INFO_LIST,

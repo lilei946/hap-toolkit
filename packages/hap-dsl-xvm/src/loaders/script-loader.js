@@ -5,8 +5,8 @@
 
 'use strict'
 
-import { parseScript } from '@hap-toolkit/compiler'
-import { globalConfig } from '@hap-toolkit/shared-utils'
+import { parseScript } from '@hap-toolkit-vivo/compiler'
+import { globalConfig } from '@hap-toolkit-vivo/shared-utils'
 
 export default function scriptLoader(source, sourcemap) {
   const { parsed } = parseScript(source)

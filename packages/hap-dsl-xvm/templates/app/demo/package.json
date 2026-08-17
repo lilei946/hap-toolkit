@@ -23,7 +23,7 @@
     "prettier": "^1.15.3",
     "prettier-plugin-ux": "^0.3.0",
     "colors": "^1.4.0",
-    "hap-toolkit": "^{{ toolkitVersion }}"
+    "hap-toolkit-vivo": "^{{ toolkitVersion }}"
   },
   "prettier": {
     "singleQuote": true,

@@ -4,8 +4,8 @@
  */
 
 const path = require('path')
-const { getRecords, clearProjectRecord } = require('@hap-toolkit/shared-utils')
-const { globalConfig } = require('@hap-toolkit/shared-utils')
+const { getRecords, clearProjectRecord } = require('@hap-toolkit-vivo/shared-utils')
+const { globalConfig } = require('@hap-toolkit-vivo/shared-utils')
 const { launchServer } = require('../lib')
 const cwd = path.resolve(__dirname, '../fixtures/app')
 

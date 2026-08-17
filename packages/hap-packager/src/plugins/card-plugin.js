@@ -6,7 +6,7 @@
 import Compilation from 'webpack/lib/Compilation'
 import path from 'path'
 import { getLastLoaderPath } from '../common/utils'
-import { getStyleObjectId } from '@hap-toolkit/shared-utils'
+import { getStyleObjectId } from '@hap-toolkit-vivo/shared-utils'
 
 import {
   LOADER_INFO_LIST,

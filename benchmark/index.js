@@ -4,7 +4,7 @@ const fs = require('fs-extra')
 
 const toolkitRoot = path.resolve(__dirname, '..')
 
-const run = require(path.resolve(toolkitRoot, 'packages/hap-dev-utils/src/index.js')).run
+const run = require(path.resolve(toolkitRoot, 'packages/hap-dev-utils-vivo/src/index.js')).run
 const { compile, stopWatch } = require(path.resolve(
   toolkitRoot,
   'packages/hap-toolkit/lib/commands/compile.js'

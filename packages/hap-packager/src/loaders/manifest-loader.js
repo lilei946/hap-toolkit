@@ -8,7 +8,7 @@ import path from 'path'
 import fs from 'fs'
 import loaderUtils from 'loader-utils'
 
-import { logWarn } from '@hap-toolkit/shared-utils'
+import { logWarn } from '@hap-toolkit-vivo/shared-utils'
 import { isPlainObject } from '../common/utils'
 
 const REGEXP_INT = /^[-+]?[0-9]+$/

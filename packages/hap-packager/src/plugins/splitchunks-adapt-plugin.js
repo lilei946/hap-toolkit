@@ -6,8 +6,8 @@
 import path from 'path'
 import Compilation from 'webpack/lib/Compilation'
 import { getEntryFiles, getNormalizedEntry } from '../common/info'
-import { compileOptionsMeta } from '@hap-toolkit/shared-utils'
-import { isEmptyObject } from '@hap-toolkit/compiler'
+import { compileOptionsMeta } from '@hap-toolkit-vivo/shared-utils'
+import { isEmptyObject } from '@hap-toolkit-vivo/compiler'
 
 let ConcatSource
 

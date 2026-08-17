@@ -2,7 +2,7 @@
  * Copyright (c) 2024-present, the hapjs-platform Project Contributors
  * SPDX-License-Identifier: Apache-2.0
  */
-import { parseActions } from '@hap-toolkit/compiler'
+import { parseActions } from '@hap-toolkit-vivo/compiler'
 
 export default function actionLoader(source) {
   let actionStr = ''

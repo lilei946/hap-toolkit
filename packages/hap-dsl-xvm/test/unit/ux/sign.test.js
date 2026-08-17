@@ -7,8 +7,8 @@
 
 const fs = require('fs')
 const path = require('path')
-const { mkdirsSync } = require('@hap-toolkit/shared-utils')
-const { doSign } = require('@hap-toolkit/packager')
+const { mkdirsSync } = require('@hap-toolkit-vivo/shared-utils')
+const { doSign } = require('@hap-toolkit-vivo/packager')
 
 /**
  * Style

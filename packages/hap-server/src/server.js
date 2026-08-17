@@ -14,16 +14,19 @@ import {
   colorconsole,
   globalConfig,
   clearProjectRecord
-} from '@hap-toolkit/shared-utils'
+} from '@hap-toolkit-vivo/shared-utils'
 import { browerOptions } from './config'
-const moduler = [require('@hap-toolkit/debugger')]
+const moduler = [require('@hap-toolkit-vivo/debugger')]
 let server = null
 export async function launch(conf) {
   return new Promise(async (resolve) => {
     try {
       // 'debug' 模式只需要 debugger 模块
       if (globalConfig.command !== 'debug') {
-        moduler.push((await import('@hap-toolkit/packager')).router, require('./preview/index.js'))
+        moduler.push(
+          (await import('@hap-toolkit-vivo/packager')).router,
+          require('./preview/index.js')
+        )
       }
       const app = new Koa()
       // 插件方式的预览页面是iframe，快应用开发ajax请求会受同源策略限制，需要根据/api/proxy判断是否在node服务端做请求接口

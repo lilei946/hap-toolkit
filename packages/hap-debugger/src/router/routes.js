@@ -16,7 +16,7 @@ import {
   getRecords,
   getProjectClients,
   readJson
-} from '@hap-toolkit/shared-utils'
+} from '@hap-toolkit-vivo/shared-utils'
 
 import { startChrome, trackDebug, eventAlias } from '../utils'
 import { getDebugInfoFromRequest, getInspectorUrl, LINK_MODE, callDeviceWithOwnSn } from './service'

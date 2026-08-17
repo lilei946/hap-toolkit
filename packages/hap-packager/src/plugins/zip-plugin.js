@@ -5,7 +5,12 @@
 
 import fs from 'fs-extra'
 import path from 'path'
-import { colorconsole, readJson, globalConfig, compileOptionsMeta } from '@hap-toolkit/shared-utils'
+import {
+  colorconsole,
+  readJson,
+  globalConfig,
+  compileOptionsMeta
+} from '@hap-toolkit-vivo/shared-utils'
 import { sortFilesBy, lsdirdeep, genPriorities } from '../common/utils'
 import { getSkeletonConfig } from '../common/info'
 import { DIGEST_ZIP_PATH } from '../common/constant'

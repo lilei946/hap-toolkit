@@ -9,7 +9,7 @@ import parse5 from 'parse5'
 import Parser from 'parse5/lib/parser'
 import Tokenizer from 'parse5/lib/tokenizer'
 
-import { colorconsole, compileOptionsObject } from '@hap-toolkit/shared-utils'
+import { colorconsole, compileOptionsObject } from '@hap-toolkit-vivo/shared-utils'
 import validator from './validator'
 import { compressTemplateAttr } from './compress'
 

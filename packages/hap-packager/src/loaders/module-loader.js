@@ -3,8 +3,8 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
-import { logWarn } from '@hap-toolkit/shared-utils'
-import { scripter } from '@hap-toolkit/compiler'
+import { logWarn } from '@hap-toolkit-vivo/shared-utils'
+import { scripter } from '@hap-toolkit-vivo/compiler'
 import { searchModuleImport } from '../common/shared'
 
 /**

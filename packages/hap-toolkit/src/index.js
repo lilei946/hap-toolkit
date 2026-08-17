@@ -3,8 +3,8 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
-import { BuildModeManager } from '@hap-toolkit/shared-utils'
-import { launchServer, stopServer, updateWebViewOptions } from '@hap-toolkit/server'
+import { BuildModeManager } from '@hap-toolkit-vivo/shared-utils'
+import { launchServer, stopServer, updateWebViewOptions } from '@hap-toolkit-vivo/server'
 import { compile, stopWatch, killAdb } from './commands/compile'
 
 /**

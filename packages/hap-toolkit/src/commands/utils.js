@@ -13,7 +13,7 @@ import {
   colorconsole,
   readJson,
   globalConfig
-} from '@hap-toolkit/shared-utils'
+} from '@hap-toolkit-vivo/shared-utils'
 
 const { clientRecordPath } = globalConfig
 

@@ -11,7 +11,7 @@ import {
   globalConfig,
   recordClient,
   removeClientBySn
-} from '@hap-toolkit/shared-utils'
+} from '@hap-toolkit-vivo/shared-utils'
 import debuglog from './debuglog'
 
 const REMOTE_REVERSE_PORT = 12306

@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
-const { parseFragmentsWithCache, parseTemplate } = require('@hap-toolkit/compiler')
+const { parseFragmentsWithCache, parseTemplate } = require('@hap-toolkit-vivo/compiler')
 const { processImportFrag } = require('../../lib/loaders/ux-fragment-utils')
 
 describe('ux-fragment-utils', () => {

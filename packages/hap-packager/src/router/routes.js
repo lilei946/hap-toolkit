@@ -15,7 +15,7 @@ import {
   recordClient,
   getRecordClient,
   getUseFullPackage
-} from '@hap-toolkit/shared-utils'
+} from '@hap-toolkit-vivo/shared-utils'
 
 import {
   getProjectInfo,

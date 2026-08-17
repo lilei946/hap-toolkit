@@ -4,7 +4,11 @@
  */
 
 import Compilation from 'webpack/lib/Compilation'
-import { globalConfig, compileOptionsObject, compileOptionsMeta } from '@hap-toolkit/shared-utils'
+import {
+  globalConfig,
+  compileOptionsObject,
+  compileOptionsMeta
+} from '@hap-toolkit-vivo/shared-utils'
 import { getEntryFiles, getLiteEntryFiles, getNormalizedEntry } from '../common/info'
 
 let ConcatSource

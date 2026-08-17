@@ -9,7 +9,7 @@ import {
   getServerIPAndPort,
   getIPv4IPAddress,
   getClientIPAddress
-} from '@hap-toolkit/shared-utils'
+} from '@hap-toolkit-vivo/shared-utils'
 
 export const LINK_MODE = {
   NULL: 0,

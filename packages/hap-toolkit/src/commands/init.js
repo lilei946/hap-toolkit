@@ -9,8 +9,8 @@ import glob from 'glob'
 import inquirer from 'inquirer'
 import chalk from 'chalk'
 
-import { mkdirsSync, renderString, relateCwd, colorconsole } from '@hap-toolkit/shared-utils'
-import { template } from '@hap-toolkit/dsl-xvm'
+import { mkdirsSync, renderString, relateCwd, colorconsole } from '@hap-toolkit-vivo/shared-utils'
+import { template } from '@hap-toolkit-vivo/dsl-xvm'
 
 const allSupportedDeviceArray = ['phone', 'tv', 'car', 'watch']
 const allSupportedDevicesString = allSupportedDeviceArray.join(',')

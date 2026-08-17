@@ -5,8 +5,8 @@
 
 import path from 'path'
 import loaderUtils from 'loader-utils'
-import { parseFragmentsWithCache, ENTRY_TYPE, templater } from '@hap-toolkit/compiler'
-import { globalConfig, compileOptionsObject } from '@hap-toolkit/shared-utils'
+import { parseFragmentsWithCache, ENTRY_TYPE, templater } from '@hap-toolkit-vivo/compiler'
+import { globalConfig, compileOptionsObject } from '@hap-toolkit-vivo/shared-utils'
 
 import {
   processImportFrag,

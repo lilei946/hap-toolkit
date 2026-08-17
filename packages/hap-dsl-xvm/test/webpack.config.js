@@ -6,8 +6,8 @@
 import { sync as resolveSync } from 'resolve'
 import path from 'path'
 import webpack from 'webpack'
-import { ResourcePlugin, HandlerPlugin, ZipPlugin } from '@hap-toolkit/packager'
-import { compileOptionsMeta, globalConfig } from '@hap-toolkit/shared-utils'
+import { ResourcePlugin, HandlerPlugin, ZipPlugin } from '@hap-toolkit-vivo/packager'
+import { compileOptionsMeta, globalConfig } from '@hap-toolkit-vivo/shared-utils'
 import { resolveTestEntries, resolveLoader } from './utils'
 
 const src = path.join(__dirname, './case/ux')
@@ -44,7 +44,7 @@ export default {
         exclude: /node_modules/,
         use: [
           {
-            loader: resolveSync('@hap-toolkit/packager/lib/loaders/module-loader.js')
+            loader: resolveSync('@hap-toolkit-vivo/packager/lib/loaders/module-loader.js')
           },
           {
             loader: 'babel-loader'

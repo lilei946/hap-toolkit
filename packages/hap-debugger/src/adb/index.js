@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
-import { colorconsole } from '@hap-toolkit/shared-utils'
+import { colorconsole } from '@hap-toolkit-vivo/shared-utils'
 import debuglog from './debuglog'
 import ADBModule from './module'
 

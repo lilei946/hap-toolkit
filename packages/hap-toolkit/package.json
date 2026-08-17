@@ -1,7 +1,7 @@
 {
-  "name": "hap-toolkit",
-  "version": "2.0.9-beta.1",
-  "description": "A command line toolkit for developing Quick Apps.",
+  "name": "hap-toolkit-vivo",
+  "version": "2.1.1-alpla.4",
+  "description": "vivo 内部快应用及卡片打包工具，包含vivo特定修改，同时不定期同步联盟修改",
   "engines": {
     "node": ">=14.0.0"
   },
@@ -16,12 +16,12 @@
     "@babel/preset-env": "^7.9.6",
     "@babel/register": "^7.9.0",
     "@babel/runtime": "^7.9.6",
-    "@hap-toolkit/compiler": "2.0.9-beta.1",
-    "@hap-toolkit/debugger": "2.0.9-beta.1",
-    "@hap-toolkit/dsl-xvm": "2.0.9-beta.1",
-    "@hap-toolkit/packager": "2.0.9-beta.1",
-    "@hap-toolkit/server": "2.0.9-beta.1",
-    "@hap-toolkit/shared-utils": "2.0.9-beta.1",
+    "@hap-toolkit-vivo/compiler": "workspace:2.1.1-alpla.4",
+    "@hap-toolkit-vivo/debugger": "workspace:2.1.1-alpla.4",
+    "@hap-toolkit-vivo/dsl-xvm": "workspace:2.1.1-alpla.4",
+    "@hap-toolkit-vivo/packager": "workspace:2.1.1-alpla.4",
+    "@hap-toolkit-vivo/server": "workspace:2.1.1-alpla.4",
+    "@hap-toolkit-vivo/shared-utils": "workspace:2.1.1-alpla.4",
     "@jayfate/path": "^0.0.13",
     "adb-commander": "^0.1.9",
     "ajv": "^6.12.6",
@@ -61,6 +61,9 @@
     "strip-ansi": "^6.0.0",
     "supertest": "^3.3.0",
     "webpack-cli": "^4.3.0"
+  },
+  "publishConfig": {
+    "registry": "https://npm.vmic.xyz/"
   },
   "gitHead": "9fbf8ec01cc7fbd44a4908ecdc407a5022e89e7e"
 }

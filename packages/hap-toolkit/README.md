@@ -125,7 +125,7 @@ module.exports = function(api) {
     "babel-eslint": "^10.0.1",
     "eslint": "^5.12.1",
     "eslint-plugin-hybrid": "0.0.5",
-    "hap-toolkit": "^0.4.3"
+    "hap-toolkit-vivo": "^0.4.3"
   }
 }
 ```

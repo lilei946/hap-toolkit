@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
-import { colorconsole, isNeedFullPackage } from '@hap-toolkit/shared-utils'
+import { colorconsole, isNeedFullPackage } from '@hap-toolkit-vivo/shared-utils'
 
 import { SINGLE_PKG_SIZE, FULL_PKG_SIZE } from '../common/constant'
 

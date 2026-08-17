@@ -5,7 +5,7 @@
 
 import path from 'path'
 import fs from 'fs'
-import { colorconsole, readJson, logger, eventBus } from '@hap-toolkit/shared-utils'
+import { colorconsole, readJson, logger, eventBus } from '@hap-toolkit-vivo/shared-utils'
 import { resolveEntries } from '../utils'
 
 const { PACKAGER_WATCH_START } = eventBus

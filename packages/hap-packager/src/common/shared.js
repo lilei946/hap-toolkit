@@ -3,8 +3,8 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
-import { colorconsole } from '@hap-toolkit/shared-utils'
-import { ENTRY_TYPE } from '@hap-toolkit/compiler'
+import { colorconsole } from '@hap-toolkit-vivo/shared-utils'
+import { ENTRY_TYPE } from '@hap-toolkit-vivo/compiler'
 
 /**
  * 初始化框架信息
@@ -196,19 +196,11 @@ function frameworkInit() {
   nearmeSupportInCard.forEach((feature) => {
     global.framework.supportInCard.push(`${global.framework.module.nearme}.${feature}`)
   })
-  const serviceSupportInCard = [
-    'account',
-    'push',
-    'simCalibration',
-    'oppoinneraccount'
-  ]
+  const serviceSupportInCard = ['account', 'push', 'simCalibration', 'oppoinneraccount']
   serviceSupportInCard.forEach((feature) => {
     global.framework.supportInCard.push(`${global.framework.module.ext}.${feature}`)
   })
-  const hapSupportInCard = [
-    'io.MessageChannel',
-    'sharedStorage'
-  ]
+  const hapSupportInCard = ['io.MessageChannel', 'sharedStorage']
   hapSupportInCard.forEach((feature) => {
     global.framework.supportInCard.push(`${global.framework.module.hap}.${feature}`)
   })

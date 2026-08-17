@@ -9,7 +9,7 @@
 
 - feat: add sass-loader less-loader (#30)
 - fix: add missing deps (#36)
-- refactor: rewrite @hap-toolkit/packager with ESM
+- refactor: rewrite @hap-toolkit-vivo/packager with ESM
 
 ## [1.9.12] -2023-4.3
 

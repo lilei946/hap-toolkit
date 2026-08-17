@@ -5,7 +5,7 @@
 
 import path from 'path'
 import Compilation from 'webpack/lib/Compilation'
-import { getStyleObjectId, globalConfig } from '@hap-toolkit/shared-utils'
+import { getStyleObjectId, globalConfig } from '@hap-toolkit-vivo/shared-utils'
 import loaderUtils from 'loader-utils'
 import { parse } from '@babel/parser'
 import traverse from '@babel/traverse'

@@ -14,7 +14,7 @@ const { PACKAGER_BUILD_DONE } = eventBus
  * 编译模式管理器
  * @constructor
  * @example
- * const { BuildModeManager } = require('@hap-toolkit/shared-utils/lib/BuildModeManager')
+ * const { BuildModeManager } = require('@hap-toolkit-vivo/shared-utils/lib/BuildModeManager')
  * const bmm = new BuildModeManager(root)
  * const modeOptions = bmm.getConfig()               // {current: 0, list: [{}]}
  * bmm.addMode({name, pathName, query, scene})       // {current: 1, list: [{name, pathName, query, scene}]}

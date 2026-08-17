@@ -6,7 +6,7 @@
 import fs from 'fs'
 import path from 'path'
 import util from 'util'
-import { renderString } from '@hap-toolkit/shared-utils'
+import { renderString } from '@hap-toolkit-vivo/shared-utils'
 
 // ansi 颜色值匹配正则
 // eslint-disable-next-line

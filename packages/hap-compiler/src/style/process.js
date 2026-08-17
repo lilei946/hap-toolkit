@@ -8,7 +8,7 @@ import fs from 'fs'
 import path from 'path'
 import css from 'css'
 import cssWhat from 'css-what'
-import { extend, compileOptionsObject } from '@hap-toolkit/shared-utils'
+import { extend, compileOptionsObject } from '@hap-toolkit-vivo/shared-utils'
 import {
   validate as validateDelaration,
   validatePseudoClass,

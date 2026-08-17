@@ -5,9 +5,9 @@
 
 import { sync as resolveSync } from 'resolve'
 import path from 'path'
-import { globalConfig, compileOptionsObject } from '@hap-toolkit/shared-utils'
-import { getBabelConfigJsPath } from '@hap-toolkit/packager'
-import { ENTRY_TYPE, templater } from '@hap-toolkit/compiler'
+import { globalConfig, compileOptionsObject } from '@hap-toolkit-vivo/shared-utils'
+import { getBabelConfigJsPath } from '@hap-toolkit-vivo/packager'
+import { ENTRY_TYPE, templater } from '@hap-toolkit-vivo/compiler'
 
 import {
   stringifyLoaders,
@@ -35,10 +35,10 @@ const defaultLoaders = {
   template: resolveSync('./template-loader.js'),
   style: resolveSync('./style-loader.js'),
   script: resolveSync('./script-loader.js'),
-  module: resolveSync('@hap-toolkit/packager/lib/loaders/module-loader.js'),
+  module: resolveSync('@hap-toolkit-vivo/packager/lib/loaders/module-loader.js'),
   babel: resolveSync('babel-loader'),
   // app
-  mainfest: resolveSync('@hap-toolkit/packager/lib/loaders/manifest-loader.js'),
+  mainfest: resolveSync('@hap-toolkit-vivo/packager/lib/loaders/manifest-loader.js'),
   // page
   access: resolveSync('./access-loader.js'),
   'extract-css': resolveSync('./extract-css-loader.js'),
@@ -249,7 +249,7 @@ function makeLoaderString(type, config, newJSCard, uxType) {
       )
       compileOptionsObject.enableDiagnosis &&
         loaders.push({
-          name: resolveSync('@hap-toolkit/packager/lib/loaders/diagnosis-loader.js'),
+          name: resolveSync('@hap-toolkit-vivo/packager/lib/loaders/diagnosis-loader.js'),
           query: {
             pureScript: true,
             hookName: 'onCreate',
@@ -287,7 +287,7 @@ function makeLoaderString(type, config, newJSCard, uxType) {
 
     compileOptionsObject.enableE2e &&
       loaders.push({
-        name: resolveSync('@hap-toolkit/packager/lib/loaders/inject-suite-loader.js'),
+        name: resolveSync('@hap-toolkit-vivo/packager/lib/loaders/inject-suite-loader.js'),
         query: {
           hookName: 'onCreate'
         }

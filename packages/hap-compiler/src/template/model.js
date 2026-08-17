@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
-import { colorconsole } from '@hap-toolkit/shared-utils'
+import { colorconsole } from '@hap-toolkit-vivo/shared-utils'
 import exp from './exp'
 import { isValidValue } from '../utils'
 import validator from './validator.js'

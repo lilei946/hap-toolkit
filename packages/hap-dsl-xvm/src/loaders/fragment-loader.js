@@ -4,7 +4,7 @@
  */
 
 import loaderUtils from 'loader-utils'
-import { parseFragmentsWithCache, FRAG_TYPE } from '@hap-toolkit/compiler'
+import { parseFragmentsWithCache, FRAG_TYPE } from '@hap-toolkit-vivo/compiler'
 import { splitSourceLine, generateMap, consumeMap } from './common/utils'
 
 export default function fragmentLoader(source, inputSourceMap) {

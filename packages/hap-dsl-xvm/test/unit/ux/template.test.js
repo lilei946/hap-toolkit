@@ -5,7 +5,7 @@
 
 
 const path = require('path')
-const { wipeDynamic } = require('hap-dev-utils')
+const { wipeDynamic } = require('hap-dev-utils-vivo')
 const { resolveTestEntries, compileFiles } = require('../../utils')
 
 /**

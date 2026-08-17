@@ -8,8 +8,8 @@ import path from 'path'
 import Ajv from 'ajv'
 import AjvErrors from 'ajv-errors'
 import manifestSchema from './manifest-schema'
-import { colorconsole, KnownError, compileOptionsMeta } from '@hap-toolkit/shared-utils'
-import { getSkeletonConfig } from '@hap-toolkit/packager'
+import { colorconsole, KnownError, compileOptionsMeta } from '@hap-toolkit-vivo/shared-utils'
+import { getSkeletonConfig } from '@hap-toolkit-vivo/packager'
 
 // 主包保留名
 const MAIN_PKG_NAME = compileOptionsMeta.MAIN_PKG_NAME

@@ -11,7 +11,7 @@ const path = require('path')
 const del = require('del')
 const webpack = require('webpack')
 const JSZip = require('jszip')
-const { globalConfig } = require('@hap-toolkit/shared-utils')
+const { globalConfig } = require('@hap-toolkit-vivo/shared-utils')
 const { copyApp } = require('hap-dev-utils')
 
 const genWebpackConf = require('../lib/gen-webpack-conf').default

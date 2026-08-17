@@ -8,13 +8,13 @@ import path from 'path'
 import chalk from 'chalk'
 import inquirer from 'inquirer'
 import adbCommander from 'adb-commander'
-import { launchServer } from '@hap-toolkit/server'
+import { launchServer } from '@hap-toolkit-vivo/server'
 import {
   colorconsole,
   recordClient,
   clearProjectRecord,
   globalConfig
-} from '@hap-toolkit/shared-utils'
+} from '@hap-toolkit-vivo/shared-utils'
 import { compile } from './compile'
 import {
   downloadFile,

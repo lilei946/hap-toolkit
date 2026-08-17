@@ -9,8 +9,8 @@ const generate = require('@babel/generator').default
 const traverse = require('@babel/traverse').default
 const types = require('@babel/types')
 const loaderUtils = require('loader-utils')
-const { colorconsole } = require('@hap-toolkit/shared-utils')
-const { parseFragmentsWithCache } = require('@hap-toolkit/compiler')
+const { colorconsole } = require('@hap-toolkit-vivo/shared-utils')
+const { parseFragmentsWithCache } = require('@hap-toolkit-vivo/compiler')
 
 function generateFn(hasTestcase = false) {
   let fn = `function () {
@@ -97,7 +97,7 @@ export default function injectLoader(source) {
   if (query.uxType === 'app') {
     const appImport = types.importDeclaration(
       [],
-      types.stringLiteral('@hap-toolkit/packager/lib/runtime/app.js')
+      types.stringLiteral('@hap-toolkit-vivo/packager/lib/runtime/app.js')
     )
     astBase.program.body.unshift(appImport)
   } else if (query.uxType === 'page') {

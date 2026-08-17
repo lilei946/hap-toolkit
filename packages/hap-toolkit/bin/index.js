@@ -8,8 +8,8 @@
 const program = require('commander')
 const chalk = require('chalk')
 const semver = require('semver')
-const { colorconsole, globalConfig } = require('@hap-toolkit/shared-utils')
-const { compileOptionsMeta } = require('@hap-toolkit/shared-utils')
+const { colorconsole, globalConfig } = require('@hap-toolkit-vivo/shared-utils')
+const { compileOptionsMeta } = require('@hap-toolkit-vivo/shared-utils')
 
 // 最低支持的node版本
 const NODE_MINIMUM_VERSION = '10.13.0'
@@ -98,7 +98,7 @@ program
   .description('debug the project')
   .option('--open-browser', 'open QR code page in default browser')
   .action((options) => {
-    const { launchServer } = require('@hap-toolkit/server')
+    const { launchServer } = require('@hap-toolkit-vivo/server')
     const { openBrowser } = options
     globalConfig.command = 'debug'
     launchServer({
@@ -125,7 +125,7 @@ program
     validateBuildNameFormat
   )
   .action((options) => {
-    const { launchServer } = require('@hap-toolkit/server')
+    const { launchServer } = require('@hap-toolkit-vivo/server')
     const { compile } = require('../lib/commands/compile')
     launchServer(options)
     if (options.watch) {
@@ -228,7 +228,7 @@ program
     options.signMode = validateSignMode(signModeTmp, compileOptionsMeta.signModeEnum.RELEASE)
     options.compile = compile
 
-    const { remotePreview } = require('@hap-toolkit/server')
+    const { remotePreview } = require('@hap-toolkit-vivo/server')
     remotePreview(options)
   })
 program
@@ -261,7 +261,7 @@ program
   .option('--port <port>', 'specified port', 8000)
   .option('--open-browser', 'open QR code page in default browser')
   .action((rpkPath, options) => {
-    const { launchServer } = require('@hap-toolkit/server')
+    const { launchServer } = require('@hap-toolkit-vivo/server')
     const { port, openBrowser } = options
     launchServer({
       port,

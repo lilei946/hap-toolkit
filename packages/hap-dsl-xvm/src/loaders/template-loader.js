@@ -7,8 +7,8 @@
 
 import loaderUtils from 'loader-utils'
 
-import { parseTemplate } from '@hap-toolkit/compiler'
-import { logWarn } from '@hap-toolkit/shared-utils'
+import { parseTemplate } from '@hap-toolkit-vivo/compiler'
+import { logWarn } from '@hap-toolkit-vivo/shared-utils'
 
 import { convertPath } from './common/utils'
 

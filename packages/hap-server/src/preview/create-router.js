@@ -11,7 +11,7 @@ import KoaRouter from 'koa-router'
 import koaSend from 'koa-send'
 import JSZip from 'jszip'
 import { browerOptions } from '../config'
-import { KnownError, getLaunchPage, logger, eventBus } from '@hap-toolkit/shared-utils'
+import { KnownError, getLaunchPage, logger, eventBus } from '@hap-toolkit-vivo/shared-utils'
 
 import { renderPage, trimSlash, removeAnsiColor } from './shared'
 

@@ -4,7 +4,7 @@
  */
 
 import path from 'path'
-import { colorconsole, extend } from '@hap-toolkit/shared-utils'
+import { colorconsole, extend } from '@hap-toolkit-vivo/shared-utils'
 import exp from './exp'
 import styler from '../style'
 import checkModel from './model'

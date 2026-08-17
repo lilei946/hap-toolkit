@@ -6,7 +6,7 @@
 import path from 'path'
 import fs from 'fs-extra'
 import { builtinModules as builtinList } from 'module'
-import { readJson, colorconsole, globalConfig } from '@hap-toolkit/shared-utils'
+import { readJson, colorconsole, globalConfig } from '@hap-toolkit-vivo/shared-utils'
 
 // 兼容配置文件
 const configFileList = ['quickapp.config.js', 'hap.config.js']

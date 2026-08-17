@@ -1,13 +1,13 @@
 {
-  "name": "hap-dev-utils",
-  "version": "2.0.9-beta.1",
+  "name": "hap-dev-utils-vivo",
+  "version": "2.1.1-alpla.4",
   "private": true,
   "description": "utils of development and testing",
   "engines": {
     "node": ">=14.0.0"
   },
   "keywords": [
-    "hap-toolkit",
+    "hap-toolkit-vivo",
     "dev",
     "utils"
   ],

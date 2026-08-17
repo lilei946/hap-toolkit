@@ -3,8 +3,8 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
-import { getIPv4IPAddress } from '@hap-toolkit/shared-utils'
-import { createPreview } from '@hap-toolkit/server'
+import { getIPv4IPAddress } from '@hap-toolkit-vivo/shared-utils'
+import { createPreview } from '@hap-toolkit-vivo/server'
 
 export default async function preview(target, { port }) {
   const previewApp = await createPreview(target)

@@ -16,7 +16,7 @@ import {
   compileOptionsObject,
   eventBus,
   globalConfig
-} from '@hap-toolkit/shared-utils'
+} from '@hap-toolkit-vivo/shared-utils'
 
 import { name, getNormalizedEntry } from '../common/info'
 import { updateManifest } from '../common/shared'

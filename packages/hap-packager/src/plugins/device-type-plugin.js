@@ -5,7 +5,7 @@
 
 import fs from 'fs'
 import path from 'path'
-import { colorconsole } from '@hap-toolkit/shared-utils'
+import { colorconsole } from '@hap-toolkit-vivo/shared-utils'
 import { mergeDeep } from '../common/utils'
 
 // merge different device configs and manifest.json into full device configs

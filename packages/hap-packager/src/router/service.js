@@ -5,7 +5,7 @@
 
 import path from 'path'
 import fs from 'fs'
-import { colorconsole, getIPv4IPAddress, getClientIPAddress } from '@hap-toolkit/shared-utils'
+import { colorconsole, getIPv4IPAddress, getClientIPAddress } from '@hap-toolkit-vivo/shared-utils'
 
 const LINK_MODE = {
   NULL: 0,

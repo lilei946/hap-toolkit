@@ -7,8 +7,8 @@ import path from 'path'
 import loaderUtils from 'loader-utils'
 import hash from 'hash-sum'
 import { SourceMapGenerator, SourceMapConsumer } from 'source-map'
-import { globalConfig } from '@hap-toolkit/shared-utils'
-import { ENTRY_TYPE } from '@hap-toolkit/compiler'
+import { globalConfig } from '@hap-toolkit-vivo/shared-utils'
+import { ENTRY_TYPE } from '@hap-toolkit-vivo/compiler'
 
 /**
  * 从文件路径中获取最后一部分（文件名(不包含扩展名)或目录名）

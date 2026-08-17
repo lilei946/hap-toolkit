@@ -19,8 +19,9 @@ temp-test-*
 /test/dist
 /packages/*/test/build
 
-scripts
 !packages/hap-dsl-xvm/templates/app/demo/scripts
 dist*
 
 workspace.code-workspace
+
+hap-toolkit-*

@@ -6,7 +6,7 @@
 // TODO duplicate of packager/src/common/utils.js
 import fs from 'fs'
 import path from 'path'
-import { globalConfig } from '@hap-toolkit/shared-utils'
+import { globalConfig } from '@hap-toolkit-vivo/shared-utils'
 
 /**
  * 合并数组属性

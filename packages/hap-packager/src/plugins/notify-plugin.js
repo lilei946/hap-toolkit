@@ -11,7 +11,7 @@ import {
   globalConfig,
   getRecords,
   getProjectClients
-} from '@hap-toolkit/shared-utils'
+} from '@hap-toolkit-vivo/shared-utils'
 
 let clientExists = false
 let isFirstUpdate = true

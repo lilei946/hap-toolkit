@@ -8,9 +8,9 @@ const del = require('del')
 const glob = require('glob')
 const { copyApp } = require('hap-dev-utils')
 const { compile } = require('../lib/commands/compile')
-const { compileOptionsMeta } = require('@hap-toolkit/shared-utils')
+const { compileOptionsMeta } = require('@hap-toolkit-vivo/shared-utils')
 const { resign } = require('../lib/commands/resign')
-const { setRemoteCryptoSignFunction } = require('@hap-toolkit/packager')
+const { setRemoteCryptoSignFunction } = require('@hap-toolkit-vivo/packager')
 
 describe('resign quickapp', () => {
   it(

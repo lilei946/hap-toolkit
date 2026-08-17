@@ -10,7 +10,7 @@ import {
   colorconsole,
   globalConfig,
   compileOptionsMeta
-} from '@hap-toolkit/shared-utils'
+} from '@hap-toolkit-vivo/shared-utils'
 import genWebpackConf from '../gen-webpack-conf'
 import { summaryErrors, summaryWarnings } from './utils'
 

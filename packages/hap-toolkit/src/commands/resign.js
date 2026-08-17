@@ -7,8 +7,8 @@ import path from 'path'
 import fs from 'fs-extra'
 import glob from 'glob'
 
-import { signForRpk, signForRpks } from '@hap-toolkit/packager'
-import { relateCwd, colorconsole, globalConfig } from '@hap-toolkit/shared-utils'
+import { signForRpk, signForRpks } from '@hap-toolkit-vivo/packager'
+import { relateCwd, colorconsole, globalConfig } from '@hap-toolkit-vivo/shared-utils'
 
 /**
  * 对rpk重新签名

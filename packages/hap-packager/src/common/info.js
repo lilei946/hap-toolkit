@@ -5,7 +5,7 @@
 
 import fs from 'fs'
 import path from 'path'
-import { readJson } from '@hap-toolkit/shared-utils'
+import { readJson } from '@hap-toolkit-vivo/shared-utils'
 
 export const name = {
   // 支持的后缀名列表

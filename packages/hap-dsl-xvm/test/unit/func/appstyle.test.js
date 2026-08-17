@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
-const { wipeDynamic } = require('hap-dev-utils')
+const { wipeDynamic } = require('hap-dev-utils-vivo')
 const { compilePage } = require('../../utils')
 
 describe('测试全局样式', () => {

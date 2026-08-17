@@ -9,7 +9,7 @@ const path = require('path')
 const fse = require('fs-extra')
 const del = require('del')
 const fetch = require('node-fetch')
-const { run, lsfiles } = require('hap-dev-utils')
+const { run, lsfiles } = require('hap-dev-utils-vivo')
 
 describe('hap-toolkit', () => {
   const packageInfo = require('hap-toolkit/package.json')

@@ -2,7 +2,7 @@ import http from 'http'
 import fs from 'fs'
 import path from 'path'
 import { URL } from 'url'
-import { colorconsole } from '@hap-toolkit/shared-utils'
+import { colorconsole } from '@hap-toolkit-vivo/shared-utils'
 
 function SignOnlinePlugin(options) {
   this.options = options

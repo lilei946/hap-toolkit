@@ -11,7 +11,7 @@ import {
   isSimplePath,
   EXPR_TYPE
 } from './utils'
-import { templater } from '@hap-toolkit/compiler'
+import { templater } from '@hap-toolkit-vivo/compiler'
 const { validator } = templater
 
 const CARD_ENTRY = '#entry'

@@ -6,7 +6,7 @@
 
 'use strict'
 const path = require('path')
-const { processImport } = require('@hap-toolkit/compiler')
+const { processImport } = require('@hap-toolkit-vivo/compiler')
 const testCssDir = path.resolve(__dirname, '../../case/ux/Helloworld/Common')
 
 const code = `

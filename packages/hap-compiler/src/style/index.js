@@ -6,7 +6,7 @@
 'use strict'
 import path from 'path'
 import css from 'css'
-import { compileOptionsObject } from '@hap-toolkit/shared-utils'
+import { compileOptionsObject } from '@hap-toolkit-vivo/shared-utils'
 import { validate as validateDelaration, mightReferlocalResource } from './validator'
 import { compressCssAttr } from './compress'
 import {

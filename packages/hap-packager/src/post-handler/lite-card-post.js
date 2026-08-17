@@ -5,7 +5,7 @@
 
 import { templateValueToCardCode } from '@aiot-toolkit/card-expression'
 import { isExpr, isObject, isConstObjOrArray, isSimpleArr, isSimplePath } from './utils'
-import { templater } from '@hap-toolkit/compiler'
+import { templater } from '@hap-toolkit-vivo/compiler'
 const { validator } = templater
 
 const TYPE_IMPORT = 'import'

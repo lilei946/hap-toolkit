@@ -4,7 +4,7 @@
  */
 
 import SocketIO from 'socket.io'
-import { colorconsole, stripPrefixForIPV4MappedIPV6Address } from '@hap-toolkit/shared-utils'
+import { colorconsole, stripPrefixForIPV4MappedIPV6Address } from '@hap-toolkit-vivo/shared-utils'
 
 export function createSocketServer(server, app) {
   const io = SocketIO(server)

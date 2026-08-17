@@ -5,7 +5,7 @@
 
 import crypto from 'crypto'
 import rs from 'jsrsasign'
-import { colorconsole } from '@hap-toolkit/shared-utils'
+import { colorconsole } from '@hap-toolkit-vivo/shared-utils'
 
 import Base64 from './base64'
 import CRC32 from './crc32'

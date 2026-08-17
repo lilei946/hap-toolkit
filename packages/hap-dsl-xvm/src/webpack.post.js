@@ -4,9 +4,9 @@
  */
 
 import { sync as resolveSync } from 'resolve'
-import { compileOptionsObject } from '@hap-toolkit/shared-utils'
+import { compileOptionsObject } from '@hap-toolkit-vivo/shared-utils'
 import ExtractCssPlugin from './plugins/extract-css-plugin'
-import { loaderWrapper } from '@hap-toolkit/packager'
+import { loaderWrapper } from '@hap-toolkit-vivo/packager'
 
 /**
  * @param webpackConf webpack配置

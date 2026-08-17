@@ -5,7 +5,7 @@
 
 import path from 'path'
 import { sync as resolveSync } from 'resolve'
-import { globalConfig, readJson, compileOptionsObject } from '@hap-toolkit/shared-utils'
+import { globalConfig, readJson, compileOptionsObject } from '@hap-toolkit-vivo/shared-utils'
 
 import {
   WidgetFingerprintPlugin,
@@ -98,7 +98,7 @@ function postHook(webpackConf, defaultsOptions, quickappConfig = {}) {
   const configDebugInManifest = process.env.NODE_PHASE !== 'prod'
 
   const rpkComment = JSON.stringify({
-    // 版本号和 @hap-toolkit/packager 相同
+    // 版本号和 @hap-toolkit-vivo/packager 相同
     originType,
     toolkit: require('../package.json').version,
     timeStamp: new Date().toJSON(),

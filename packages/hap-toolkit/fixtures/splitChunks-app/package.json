@@ -15,6 +15,6 @@
     "babel-eslint": "^10.0.1",
     "eslint": "^5.12.1",
     "eslint-plugin-hybrid": "0.0.5",
-    "hap-toolkit": "^0.6.13"
+    "hap-toolkit-vivo": "^0.6.13"
   }
 }

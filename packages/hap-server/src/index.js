@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
-import { setCustomConfig, colorconsole } from '@hap-toolkit/shared-utils'
+import { setCustomConfig, colorconsole } from '@hap-toolkit-vivo/shared-utils'
 import config, { browerOptions } from './config'
 import { launch, stop } from './server'
 import { remotePreview } from './preview/remote-preview'

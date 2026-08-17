@@ -6,8 +6,8 @@
 'use strict'
 
 import loaderUtils from 'loader-utils'
-import { parseStyle } from '@hap-toolkit/compiler'
-import { logWarn, compileOptionsObject } from '@hap-toolkit/shared-utils'
+import { parseStyle } from '@hap-toolkit-vivo/compiler'
+import { logWarn, compileOptionsObject } from '@hap-toolkit-vivo/shared-utils'
 
 import { convertPath, getWebpackOptions } from './common/utils'
 

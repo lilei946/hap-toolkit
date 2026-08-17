@@ -1,6 +1,6 @@
 {
-  "name": "@hap-toolkit/server",
-  "version": "2.0.9-beta.1",
+  "name": "@hap-toolkit-vivo/server",
+  "version": "2.1.1-alpla.4",
   "description": "hap server",
   "engines": {
     "node": ">=14.0.0"
@@ -9,7 +9,7 @@
     "access": "public"
   },
   "keywords": [
-    "hap-toolkit",
+    "hap-toolkit-vivo",
     "quickapp"
   ],
   "main": "lib/index.js",
@@ -26,9 +26,9 @@
   ],
   "dependencies": {
     "@babel/runtime": "^7.9.6",
-    "@hap-toolkit/debugger": "2.0.9-beta.1",
-    "@hap-toolkit/packager": "2.0.9-beta.1",
-    "@hap-toolkit/shared-utils": "2.0.9-beta.1",
+    "@hap-toolkit-vivo/debugger": "workspace:2.1.1-alpla.4",
+    "@hap-toolkit-vivo/packager": "workspace:2.1.1-alpla.4",
+    "@hap-toolkit-vivo/shared-utils": "workspace:2.1.1-alpla.4",
     "@jayfate/path": "^0.0.13",
     "crypto-js": "^4.1.1",
     "fs-extra": "^10.0.0",
