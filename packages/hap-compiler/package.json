@@ -1,6 +1,6 @@
 {
   "name": "@hap-toolkit-vivo/compiler",
-  "version": "2.1.1-alpla.4",
+  "version": "2.1.1",
   "description": "compiler of hap-toolkit",
   "engines": {
     "node": ">=14.0.0"
@@ -22,7 +22,7 @@
     "lib/**/*.js"
   ],
   "dependencies": {
-    "@hap-toolkit-vivo/shared-utils": "workspace:2.1.1-alpla.4",
+    "@hap-toolkit-vivo/shared-utils": "workspace:2.1.1",
     "@jayfate/path": "^0.0.13",
     "css": "^2.2.4",
     "css-what": "^2.1.3",

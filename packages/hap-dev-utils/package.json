@@ -1,6 +1,6 @@
 {
   "name": "hap-dev-utils-vivo",
-  "version": "2.1.1-alpla.4",
+  "version": "2.1.1",
   "private": true,
   "description": "utils of development and testing",
   "engines": {

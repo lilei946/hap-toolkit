@@ -1,6 +1,6 @@
 {
   "name": "@hap-toolkit-vivo/packager",
-  "version": "2.1.1-alpla.4",
+  "version": "2.1.1",
   "description": "@hap-toolkit-vivo/packager",
   "engines": {
     "node": ">=14.0.0"
@@ -44,8 +44,8 @@
     "@babel/traverse": "^7.9.6",
     "@babel/types": "^7.9.6",
     "@hap-toolkit/aaptjs": "^2.0.0",
-    "@hap-toolkit-vivo/compiler": "workspace:2.1.1-alpla.4",
-    "@hap-toolkit-vivo/shared-utils": "workspace:2.1.1-alpla.4",
+    "@hap-toolkit-vivo/compiler": "workspace:2.1.1",
+    "@hap-toolkit-vivo/shared-utils": "workspace:2.1.1",
     "@jayfate/path": "^0.0.13",
     "babel-loader": "^8.1.0",
     "flat": "^5.0.2",
