@@ -17,6 +17,19 @@ const publishOrder = [
   'hap-toolkit-vivo'
 ]
 
+// 根据版本号决定发布 tag：包含 alpha 则发布 alpha，包含 beta 则发布 beta，否则发布 latest
+function getPublishTag() {
+  const lernaInfo = require(path.join(cwd, 'lerna.json'))
+  const version = lernaInfo.version
+  if (version.includes('alpha')) {
+    return 'alpha'
+  }
+  if (version.includes('beta')) {
+    return 'beta'
+  }
+  return 'latest'
+}
+
 function getTgzName(pkgName) {
   const name = pkgName.replace(/^@/, '').replace('/', '-')
   const files = glob.sync(`${name}-*.tgz`, { cwd: distPath })
@@ -29,7 +42,8 @@ function publish() {
     process.exit(1)
   }
 
-  console.log('========== 开始发布到 npm.vmic.xyz ==========\n')
+  const publishTag = getPublishTag()
+  console.log(`========== 开始发布到 npm.vmic.xyz（tag: ${publishTag}） ==========\n`)
 
   let successCount = 0
   let failCount = 0
@@ -45,7 +59,7 @@ function publish() {
     console.log(`[发布] ${pkgName} → ${tgzFile}`)
 
     try {
-      execSync(`npm publish "${tgzPath}" --tag beta --registry https://npm.vmic.xyz/`, {
+      execSync(`npm publish "${tgzPath}" --tag ${publishTag} --registry https://npm.vmic.xyz/`, {
         cwd,
         stdio: [0, 1, 2]
       })

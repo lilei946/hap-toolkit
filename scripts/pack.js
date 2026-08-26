@@ -115,6 +115,14 @@ function start(dot) {
 }
 
 del([distPath]).then(() => {
+  // 编译前置：重新构建 lib/，确保产物引用最新的源码与包名
+  console.log('========== 开始编译 ==========')
+  execSync('npm run build', {
+    cwd: path.resolve(__dirname, '..'),
+    stdio: [0, 1, 2]
+  })
+  console.log('========== 编译完成 ==========\n')
+
   fs.mkdir(distPath, () => {
     start('.')
     start('..')
