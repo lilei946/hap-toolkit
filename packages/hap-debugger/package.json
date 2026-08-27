@@ -1,6 +1,6 @@
 {
   "name": "@hap-toolkit-vivo/debugger",
-  "version": "2.1.1",
+  "version": "2.1.3",
   "description": "@hap-toolkit-vivo/debugger",
   "engines": {
     "node": ">=14.0.0"
@@ -29,7 +29,7 @@
   ],
   "dependencies": {
     "@hap-toolkit/chrome-devtools-frontend": "^1.1.2",
-    "@hap-toolkit-vivo/shared-utils": "workspace:2.1.1",
+    "@hap-toolkit-vivo/shared-utils": "workspace:2.1.3",
     "@jayfate/path": "^0.0.13",
     "@sentry/node": "^5.26.0",
     "adb-commander": "^0.1.9",

@@ -1,6 +1,6 @@
 {
   "name": "integration-tests",
-  "version": "2.1.1",
+  "version": "2.1.3",
   "description": "intergration tests",
   "engines": {
     "node": ">=14.0.0"
@@ -18,8 +18,8 @@
   "devDependencies": {
     "del": "^4.1.1",
     "glob": "^7.1.6",
-    "hap-dev-utils-vivo": "workspace:2.1.1",
-    "hap-toolkit-vivo": "workspace:2.1.1",
+    "hap-dev-utils-vivo": "workspace:2.1.3",
+    "hap-toolkit-vivo": "workspace:2.1.3",
     "jest": "^24.9.0",
     "node-fetch": "^2.3.0"
   },
