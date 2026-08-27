@@ -65,7 +65,7 @@ describe('initialize a project', () => {
 
       const writedPkg = fs.readFileSync(`./${TEST_NAME}/package.json`, 'utf-8')
       const pkgInfo = JSON.parse(writedPkg)
-      expect(pkgInfo.devDependencies['hap-toolkit']).toBe('^' + packageInfo.version)
+      expect(pkgInfo.devDependencies['hap-toolkit-vivo']).toBe('^' + packageInfo.version)
       await del([TEST_NAME], { force: true })
     },
     50 * 60 * 1000

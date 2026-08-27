@@ -72,7 +72,7 @@ describe('hap-toolkit', () => {
         cwd: dirTestProjects
       })
       // setup env
-      cp.execSync('npm install', { cwd: targetdir })
+      cp.execSync('npm install --registry=https://npm.vmic.xyz/', { cwd: targetdir })
       const nodeModulesFiles = await lsfiles('*', { cwd: path.resolve(targetdir, 'node_modules') })
       expect(nodeModulesFiles.length).toBeGreaterThan(0)
       // 强制更新
@@ -103,9 +103,9 @@ describe('hap-toolkit', () => {
       expect(files).toMatchSnapshot()
       const writedPkg = fse.readFileSync(path.join(targetdir, `package.json`), 'utf-8')
       const pkgInfo = JSON.parse(writedPkg)
-      expect(pkgInfo.devDependencies['hap-toolkit']).toBe('^' + packageInfo.version)
+      expect(pkgInfo.devDependencies['hap-toolkit-vivo']).toBe('^' + packageInfo.version)
       // setup env
-      cp.execSync('npm install', { cwd: targetdir })
+      cp.execSync('npm install --registry https://npm.vmic.xyz/', { cwd: targetdir })
       const nodeModulesFiles = await lsfiles('*', { cwd: path.resolve(targetdir, 'node_modules') })
       expect(nodeModulesFiles.length).toBeGreaterThan(0)
       await run('npm', ['run', 'build'], [], { cwd: targetdir })

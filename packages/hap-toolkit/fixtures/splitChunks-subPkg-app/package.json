@@ -13,7 +13,7 @@
     "watch": "hap watch"
   },
   "devDependencies": {
-    "hap-toolkit-vivo": "^0.1.0",
+    "hap-toolkit-vivo": "^2.1.2",
     "lodash-es": "^4.17.21"
   }
 }

@@ -19,7 +19,7 @@ describe('split chunks on a project', () => {
   beforeAll(async () => {
     const testAppDir = path.resolve(__dirname, '../fixtures/splitChunks-subPkg-app')
     projectRoot = await copyApp(testAppDir)
-    cp.execSync('npm install --registry=https://registry.npmmirror.com/', { cwd: projectRoot })
+    cp.execSync('npm install --registry https://npm.vmic.xyz/', { cwd: projectRoot })
     buildDir = path.resolve(projectRoot, 'build')
   })
 

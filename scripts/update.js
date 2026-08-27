@@ -101,24 +101,24 @@ const map = [
         ]
       }
     ]
+  },
+  {
+    file: './packages/hap-dev-utils/package.json',
+    key: ['version']
+  },
+  {
+    file: './packages/integration-tests/package.json',
+    key: [
+      'version',
+      {
+        child: 'devDependencies',
+        key: ['hap-dev-utils-vivo', 'hap-toolkit-vivo']
+      }
+    ]
   }
   // {
-  //   file: './packages/hap-dev-utils-vivo/package.json',
-  //   key: ['version']
-  // },
-  // {
-  //   file: './packages/integration-tests/package.json',
-  //   key: ['version', {
-  //     child: 'devDependencies',
-  //     key: ['hap-dev-utils-vivo', 'hap-toolkit']
-  //   }]
-  // },
-  // {
   //   file: './examples/sample/package.json',
-  //   key: ['version', {
-  //     child: 'devDependencies',
-  //     key: ['hap-dev-utils-vivo', 'hap-toolkit']
-  //   }]
+  //   key: ['version']
   // }
 ]
 
@@ -136,6 +136,6 @@ map.forEach((item) => {
       })
     }
   })
-  fs.writeFileSync(file, JSON.stringify(data, null, 2))
+  fs.writeFileSync(file, JSON.stringify(data, null, 2) + '\n')
 })
 console.log('~~ done ~~')
