@@ -1,6 +1,6 @@
 {
   "name": "hap",
-  "version": "2.1.3",
+  "version": "2.1.5",
   "description": "A command line toolkit for developing Quick Apps.",
   "private": true,
   "workspaces": [

@@ -1,6 +1,6 @@
 {
   "name": "@hap-toolkit-vivo/shared-utils",
-  "version": "2.1.3",
+  "version": "2.1.5",
   "description": "hap shared utils",
   "engines": {
     "node": ">=14.0.0"

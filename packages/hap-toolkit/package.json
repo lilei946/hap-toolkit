@@ -1,6 +1,6 @@
 {
   "name": "hap-toolkit-vivo",
-  "version": "2.1.3",
+  "version": "2.1.5",
   "description": "vivo 内部快应用及卡片打包工具，包含vivo特定修改，同时不定期同步联盟修改",
   "engines": {
     "node": ">=14.0.0"
@@ -16,12 +16,12 @@
     "@babel/preset-env": "^7.9.6",
     "@babel/register": "^7.9.0",
     "@babel/runtime": "^7.9.6",
-    "@hap-toolkit-vivo/compiler": "workspace:2.1.3",
-    "@hap-toolkit-vivo/debugger": "workspace:2.1.3",
-    "@hap-toolkit-vivo/dsl-xvm": "workspace:2.1.3",
-    "@hap-toolkit-vivo/packager": "workspace:2.1.3",
-    "@hap-toolkit-vivo/server": "workspace:2.1.3",
-    "@hap-toolkit-vivo/shared-utils": "workspace:2.1.3",
+    "@hap-toolkit-vivo/compiler": "workspace:2.1.5",
+    "@hap-toolkit-vivo/debugger": "workspace:2.1.5",
+    "@hap-toolkit-vivo/dsl-xvm": "workspace:2.1.5",
+    "@hap-toolkit-vivo/packager": "workspace:2.1.5",
+    "@hap-toolkit-vivo/server": "workspace:2.1.5",
+    "@hap-toolkit-vivo/shared-utils": "workspace:2.1.5",
     "@jayfate/path": "^0.0.13",
     "adb-commander": "^0.1.9",
     "ajv": "^6.12.6",
