@@ -22,6 +22,7 @@
     "prettier": "prettier \"**/*.{js,ts,tsx,md,css,html,yml}\" --write",
     "prettier-check": "prettier --list-different \"**/*.{js,ts,tsx,md,css,html,yml}\"",
     "prepare": "husky install",
+    "release": "node scripts/release.js",
     "postinstall": "cd examples/sample && yarn install --registry https://registry.npmmirror.com/ && cd ../.."
   },
   "husky": {
